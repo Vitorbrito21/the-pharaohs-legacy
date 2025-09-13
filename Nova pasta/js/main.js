@@ -1,0 +1,1 @@
+console.log('The Pharaoh\'s Legacy ativo');
